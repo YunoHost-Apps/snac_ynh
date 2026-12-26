@@ -7,7 +7,7 @@ name = "snac2"
 description.en = "A simple, minimalistic ActivityPub instance (Fediverse) with a file-based storage system"
 description.fr = "Une instance ActivityPub simple et minimaliste (Fediverse) avec un stockage basé sur des fichiers"
 
-version = "2.97~ynh1"
+version = "2.98~ynh1"
 
 maintainers = ["rochacbruno"]
 
@@ -60,8 +60,8 @@ ram.runtime = "64M"
 
 [resources]
     [resources.sources.main]
-    url = "https://codeberg.org/grunfink/snac2/archive/2.97.tar.gz"
-    sha256 = "54d54b8b9647147a6afd28fd7af0e619e21c8aef083d825db3b99d9a0e5370f8"
+    url = "https://codeberg.org/grunfink/snac2/archive/2.98.tar.gz"
+    sha256 = "82593e883fecd4367cad3c80eaeed746ccd03c62945d8aa6443f4e43db71a05d"
 
     autoupdate.strategy = "latest_forgejo_tag"
     autoupdate.upstream = "https://codeberg.org/grunfink/snac2"
